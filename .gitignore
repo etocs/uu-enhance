@@ -22,3 +22,9 @@
 
 # 本地逆向样本(不入库)
 /GameViewer*.exe
+
+# Diagnostic data can contain personal paths and process memory.
+uu-enhance.log
+uu-enhance.log.*
+*.dmp
+*.mdmp
